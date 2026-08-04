@@ -1,0 +1,37 @@
+5{result} * {base}5 MOD
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+Base = Base * Base MOD
+exponent halved FLOOR
+184129902670480{result} * {base}36825980534096 MOD
+Base = Base * Base MOD
+exponent halved FLOOR
+Ended with ciphertext: 184129902670480
